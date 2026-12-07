@@ -39,7 +39,7 @@ notamment :
 
 # 📺 Vidéo
 
-Lien Youtube: [https://www.youtube.com/@Baronnix](https://www.youtube.com/@Baronnix)
+Lien Youtube: [https://www.youtube.com/watch?v=-mJPVd3h5hE](https://www.youtube.com/watch?v=-mJPVd3h5hE)
 
 ## 2. Les prérequis et le matériel nécessaire
 
