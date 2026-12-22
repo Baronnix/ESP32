@@ -21,6 +21,10 @@ Nous utiliserons ainsi les 16 voies du CD74HC4067 avec seulement quatre GPIO de 
 
 > **Important :** le CD74HC4067 ne possède qu'une seule voie commune. Une seule des 16 voies est reliée à `SIG` à la fois. Le programme devra donc sélectionner les voies successivement. Les entrées ne sont pas toutes échantillonnées exactement au même instant et les sorties ne sont pas pilotées simultanément par des signaux indépendants.
 
+# 📺 Vidéo
+
+Lien Youtube: [https://www.youtube.com/watch?v=ml2buFx8DzA](https://www.youtube.com/watch?v=ml2buFx8DzA)
+
 ### Ce que nous allons réaliser
 
 À la fin de ce tutoriel, nous saurons :
