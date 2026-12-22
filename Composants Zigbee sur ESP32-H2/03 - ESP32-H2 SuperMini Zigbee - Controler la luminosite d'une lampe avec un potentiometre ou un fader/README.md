@@ -26,7 +26,7 @@ Le fonctionnement est le suivant :
 # 📺 Vidéo
 
 Lien Youtube :
-[https://www.youtube.com/@Baronnix](https://www.youtube.com/@Baronnix)
+[https://www.youtube.com/watch?v=3TWVF7iws4s](https://www.youtube.com/watch?v=3TWVF7iws4s)
 
 # Réalisation du périphérique et intégration dans Home Assistant
 
